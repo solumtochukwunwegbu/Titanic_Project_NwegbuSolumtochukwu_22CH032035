@@ -1,0 +1,6 @@
+Name: Nwegbu Solumtochukwu
+Matric Number: 22CH032035
+Machine Learning Algorithm Used: Random Forest Classifier
+Model persistence method used: Pickle
+Live URL of the hosted application: 
+GitHub repository link: https://github.com/solumtochukwunwegbu/Titanic_Project_NwegbuSolumtochukwu_22CH032035
